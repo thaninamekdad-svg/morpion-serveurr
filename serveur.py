@@ -11,8 +11,7 @@ from flask_socketio import SocketIO, emit, join_room
 app = Flask(__name__)
 app.config["SECRET_KEY"] = "morpion_secret"
 
-socketio = SocketIO(app, cors_allowed_origins="*", async_mode="eventlet")
-
+socketio = SocketIO(app, cors_allowed_origins="*", async_mode="gevent")
 parties = {}
 
 
